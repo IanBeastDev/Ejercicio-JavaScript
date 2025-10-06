@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio JavaScript</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Formulario con Validación</h1>
+
+  <div class="contenedor">
+    <form id="miFormulario">
+      <div>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+      </div>
+      <div>
+        <label for="apellidos">Apellidos:</label>
+        <input type="text" id="apellidos" name="apellidos">
+      </div>
+      <div>
+        <label for="edad">Edad:</label>
+        <input type="number" id="edad" name="edad">
+      </div>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <div class="info" id="infoBox">
+      <h2>Datos del Usuario</h2>
+      <p id="datos"></p>
+      <button class="cerrar" id="cerrarBtn">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
